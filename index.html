@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Java Quiz & Joke Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Java Learning Hub</h1>
+
+        <!-- Section 1: Java Quiz -->
+        <div id="quiz-section" class="card">
+            <h2>☕ Java Quiz</h2>
+            <div id="quiz-container">
+                <p id="question-text">Question will appear here.</p>
+                <div id="options-container">
+                    <!-- Buttons for options will be created by JavaScript -->
+                </div>
+                <button id="next-btn" class="main-btn">Next</button>
+            </div>
+
+            <!-- Result Area (Hidden initially) -->
+            <div id="result-container" class="hidden">
+                <p id="score-text"></p>
+                <button id="restart-btn" class="main-btn">Restart Quiz</button>
+            </div>
+        </div>
+
+        <!-- Section 2: Joke Generator -->
+        <div id="joke-section" class="card">
+            <h2>😆 Programming Jokes</h2>
+            <p id="joke-display">Click the button to hear a joke!</p>
+            <button id="joke-btn" class="main-btn">Generate Joke</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
